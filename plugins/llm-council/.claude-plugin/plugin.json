@@ -1,0 +1,6 @@
+{
+  "name": "llm-council",
+  "description": "Runs a question or decision through 5 independent advisors, anonymous peer review and a chairman verdict.",
+  "version": "1.0.0",
+  "author": { "name": "Ole Lehmann (original skill)" }
+}
