@@ -1,0 +1,19 @@
+{
+  "name": "claude-skills-llm-council",
+  "owner": {
+    "name": "Cyndi Silva",
+    "url": "https://github.com/NayeliSilva2322"
+  },
+  "metadata": {
+    "description": "LLM Council: a skill that runs decisions through 5 AI advisors with peer review"
+  },
+  "plugins": [
+    {
+      "name": "llm-council",
+      "source": "./plugins/llm-council",
+      "description": "Runs a question or decision through 5 independent advisors, anonymous peer review and a chairman verdict. Based on Karpathy's LLM Council.",
+      "version": "1.0.0",
+      "keywords": ["decision-making", "council", "peer-review"]
+    }
+  ]
+}
