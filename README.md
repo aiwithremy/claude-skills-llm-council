@@ -99,6 +99,18 @@ Claude creará los 5 asesores, hará la revisión entre pares (*peer review*) y 
 
 ---
 
+## Otras skills en este marketplace
+
+| Plugin | Para qué sirve | Origen |
+|---|---|---|
+| `domain-modeling` | Afinar los términos y conceptos de un proyecto | [mattpocock/skills](https://github.com/mattpocock/skills), de Matt Pocock (licencia MIT) |
+
+```
+/plugin install domain-modeling@claude-skills-llm-council
+```
+
+---
+
 ## Créditos
 
 Esta skill fue creada por [Ole Lehmann](https://x.com/itsolelehmann). Síguelo, el hombre cocina (*the man cooks*).
