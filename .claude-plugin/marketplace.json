@@ -1,0 +1,32 @@
+{
+  "name": "claude-skills-llm-council",
+  "owner": {
+    "name": "Cyndi Silva",
+    "url": "https://github.com/NayeliSilva2322"
+  },
+  "metadata": {
+    "description": "LLM Council: a skill that runs decisions through 5 AI advisors with peer review"
+  },
+  "plugins": [
+    {
+      "name": "llm-council",
+      "source": "./plugins/llm-council",
+      "description": "Runs a question or decision through 5 independent advisors, anonymous peer review and a chairman verdict. Based on Karpathy's LLM Council.",
+      "version": "1.0.0",
+      "keywords": ["decision-making", "council", "peer-review"]
+    },
+    {
+      "name": "domain-modeling",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mattpocock/skills.git",
+        "path": "skills/engineering/domain-modeling",
+        "sha": "558baad362af1352fb24c7998d758ba15ed8d581"
+      },
+      "description": "Afina el modelo de dominio: cuestiona términos ambiguos, prueba casos límite y los contrasta con el código. De Matt Pocock (MIT).",
+      "strict": false,
+      "skills": ["./"],
+      "keywords": ["domain-modeling", "glossary", "ontology"]
+    }
+  ]
+}
