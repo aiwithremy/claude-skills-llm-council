@@ -14,6 +14,16 @@
       "description": "Runs a question or decision through 5 independent advisors, anonymous peer review and a chairman verdict. Based on Karpathy's LLM Council.",
       "version": "1.0.0",
       "keywords": ["decision-making", "council", "peer-review"]
+    },
+    {
+      "name": "ontocraft",
+      "source": {
+        "source": "github",
+        "repo": "NayeliSilva2322/ontocraft",
+        "sha": "c81167762570f05d0499ca52232c8dd4478cd5eb"
+      },
+      "description": "Diseño de ontologías: preguntas de competencia, plan y validación. Basado en ontocraft de Florian Thiemer (MIT).",
+      "keywords": ["ontology", "knowledge-graph", "owl", "shacl"]
     }
   ]
 }

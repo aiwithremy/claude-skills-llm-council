@@ -99,6 +99,18 @@ Claude creará los 5 asesores, hará la revisión entre pares (*peer review*) y 
 
 ---
 
+## Otras skills en este marketplace
+
+| Plugin | Para qué sirve | Origen |
+|---|---|---|
+| `ontocraft` | Diseñar, planificar y validar ontologías | [Fork](https://github.com/NayeliSilva2322/ontocraft) de [florian23/ontocraft](https://github.com/florian23/ontocraft), de Florian Thiemer (licencia MIT) |
+
+```
+/plugin install ontocraft@claude-skills-llm-council
+```
+
+---
+
 ## Créditos
 
 Esta skill fue creada por [Ole Lehmann](https://x.com/itsolelehmann). Síguelo, el hombre cocina (*the man cooks*).
